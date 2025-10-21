@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>81 Aqui - História da Coreia</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #ffffff, #f5f5f5);
+    color: #222;
+    overflow-x: hidden;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: url('https://upload.wikimedia.org/wikipedia/commons/0/09/Flag_of_South_Korea.svg') center/cover no-repeat;
+    opacity: 0.15;
+    z-index: -1;
+  }
+  header {
+    text-align: center;
+    padding: 60px 20px;
+    background: rgba(255,255,255,0.8);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  header h1 { font-size: 2.5em; color: #003478; }
+  header p { font-size: 1.1em; color: #333; }
+  section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 30px auto;
+    background: rgba(255,255,255,0.9);
+    border-radius: 16px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  }
+  h2 { color: #c60b1e; margin-bottom: 10px; }
+  p { line-height: 1.6; margin-bottom: 10px; }
+  button {
+    background-color: #003478;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .details {
+    display: none;
+    margin-top: 10px;
+    padding: 10px;
+    background: #f9f9f9;
+    border-radius: 8px;
+  }
+  footer {
+    text-align: center;
+    padding: 50px 20px;
+    background: rgba(255,255,255,0.9);
+    font-weight: bold;
+    color: #003478;
+    font-size: 1.3em;
+  }
+  footer span {
+    display: block;
+    margin-top: 10px;
+    color: #c60b1e;
+    font-size: 1.5em;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🏯 81 Aqui - História da Coreia</h1>
+  <p>Do Reino Antigo à Era Moderna</p>
+</header>
+
+<section>
+  <h2>🗿 As Origens</h2>
+  <p>A história coreana começa há mais de 4.000 anos, com a lenda do Rei Dangun, fundador do primeiro reino, Gojoseon (2333 a.C.).</p>
+  <button onclick="toggleDetails(this)">Mais Detalhes</button>
+  <div class="details">
+    Saiba mais sobre o mito de Dangun neste link:
+    <a href="https://pt.wikipedia.org/wiki/Dangun" target="_blank">Wikipedia — Rei Dangun</a>
+  </div>
+</section>
+
+<section>
+  <h2>⚔️ Os Três Reinos</h2>
+  <p>Goguryeo, Baekje e Silla dividiram a península por séculos até que Silla unificou o território em 668 d.C.</p>
+  <button onclick="toggleDetails(this)">Mais Detalhes</button>
+  <div class="details">
+    Conheça mais sobre os Três Reinos:
+    <a href="https://pt.wikipedia.org/wiki/Tr%C3%AAs_Reinos_da_Coreia" target="_blank">Wikipedia — Três Reinos da Coreia</a>
+  </div>
+</section>
+
+<section>
+  <h2>👑 Reino Goryeo</h2>
+  <p>O nome "Coreia" vem de "Goryeo". Foi uma era de arte e porcelanas refinadas, além de avanços tecnológicos.</p>
+  <button onclick="toggleDetails(this)">Mais Detalhes</button>
+  <div class="details">
+    Leia mais sobre a Dinastia Goryeo:
+    <a href="https://pt.wikipedia.org/wiki/Dinastia_Goryeo" target="_blank">Wikipedia — Dinastia Goryeo</a>
+  </div>
+</section>
+
+<section>
+  <h2>📜 Dinastia Joseon</h2>
+  <p>De 1392 a 1910, a Coreia floresceu sob o confucionismo. O Rei Sejong criou o alfabeto Hangul.</p>
+  <button onclick="toggleDetails(this)">Mais Detalhes</button>
+  <div class="details">
+    Saiba mais sobre o Hangul e sua criação:
+    <a href="https://pt.wikipedia.org/wiki/Hangul" target="_blank">Wikipedia — Alfabeto Hangul</a><br>
+    Conheça o Rei Sejong:
+    <a href="https://pt.wikipedia.org/wiki/Sejong_o_Grande" target="_blank">Wikipedia — Rei Sejong</a>
+  </div>
+</section>
+
+<section>
+  <h2>💣 Colonização Japonesa</h2>
+  <p>De 1910 a 1945, a Coreia foi dominada pelo Japão. A cultura coreana foi reprimida, mas a resistência nunca morreu.</p>
+  <button onclick="toggleDetails(this)">Mais Detalhes</button>
+  <div class="details">
+    Saiba mais sobre o período colonial:
+    <a href="https://pt.wikipedia.org/wiki/Anexação_da_Coreia_pelo_Japão" target="_blank">Wikipedia — Colonização Japonesa</a>
+  </div>
+</section>
+
+<section>
+  <h2>🕊️ Divisão das Coreias</h2>
+  <p>Após 1945, o país se dividiu em Norte e Sul. Até hoje, a fronteira (DMZ) separa as duas Coreias.</p>
+  <button onclick="toggleDetails(this)">Mais Detalhes</button>
+  <div class="details">
+    Mais sobre a Guerra da Coreia e a DMZ:
+    <a href="https://pt.wikipedia.org/wiki/Guerra_da_Coreia" target="_blank">Wikipedia — Guerra da Coreia</a><br>
+    <a href="https://pt.wikipedia.org/wiki/Zona_Desmilitarizada_da_Coreia" target="_blank">Wikipedia — DMZ Coreana</a>
+  </div>
+</section>
+
+<section>
+  <h2>💫 Coreia Moderna</h2>
+  <p>A Coreia do Sul tornou-se um símbolo de tecnologia e cultura global, enquanto o Norte segue isolado.</p>
+  <button onclick="toggleDetails(this)">Mais Detalhes</button>
+  <div class="details">
+    Leia mais:
+    <a href="https://pt.wikipedia.org/wiki/Coreia_do_Sul" target="_blank">Wikipedia — Coreia do Sul</a><br>
+    <a href="https://pt.wikipedia.org/wiki/Coreia_do_Norte" target="_blank">Wikipedia — Coreia do Norte</a>
+  </div>
+</section>
+
+<footer>
+  <p>“E é isso, pessoal! Esperamos que vocês tenham gostado de conhecer um pouquinho mais sobre a incrível história da Coreia!”</p>
+  <span>감사합니다! (Gamsahamnida!) — Obrigado! 🇰🇷✨</span>
+</footer>
+
+<script>
+  function toggleDetails(button) {
+    const details = button.nextElementSibling;
+    details.style.display = details.style.display === 'block' ? 'none' : 'block';
+  }
+</script>
+
+</body>
+</html>
